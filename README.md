@@ -1,6 +1,6 @@
 # Stuck Pixel Fix
 
-**Live Demo: [thezoraiz.github.io/stuck-pixel-fix/](https://thezoraiz.github.io/stuck-pixel-fix/)**
+**Live App: [thezoraiz.github.io/stuck-pixel-fix/](https://thezoraiz.github.io/stuck-pixel-fix/)**
 
 A simple tool to help unstick pixels on your screen.
 
@@ -13,7 +13,7 @@ I liked [JScreenFix.com](https://www.jscreenfix.com) but wanted more control ove
 - **Close buttons**: You can close individual boxes when you're done with them.
 
 ## How to use
-1. Visit the [Live Demo](https://thezoraiz.github.io/stuck-pixel-fix/) or open `index.html` locally.
+1. Visit the [Live App](https://thezoraiz.github.io/stuck-pixel-fix/) or open `index.html` locally.
 2. Move the box over the stuck pixel.
 3. Drag corners to resize it.
 4. Add more boxes if you need.
