@@ -121,8 +121,8 @@ class PixelFixer {
                     this.container.style.top = (startT + dy) + 'px';
                 } else if (isResizing) {
                     const classes = currentResizer.classList;
-                    if (classes.contains('r')) this.container.style.width = Math.max(100, startW + dx) + 'px';
-                    if (classes.contains('b')) this.container.style.height = Math.max(100, startH + dy) + 'px';
+                    if (classes.contains('r')) this.container.style.width = Math.max(50, startW + dx) + 'px';
+                    if (classes.contains('b')) this.container.style.height = Math.max(50, startH + dy) + 'px';
                     if (classes.contains('l')) {
                         const nw = startW - dx;
                         if (nw > 100) { this.container.style.width = nw + 'px'; this.container.style.left = (startL + dx) + 'px'; }
@@ -132,8 +132,8 @@ class PixelFixer {
                         if (nh > 100) { this.container.style.height = nh + 'px'; this.container.style.top = (startT + dy) + 'px'; }
                     }
                     if (classes.contains('br')) {
-                        this.container.style.width = Math.max(100, startW + dx) + 'px';
-                        this.container.style.height = Math.max(100, startH + dy) + 'px';
+                        this.container.style.width = Math.max(50, startW + dx) + 'px';
+                        this.container.style.height = Math.max(50, startH + dy) + 'px';
                     }
                     if (classes.contains('tl')) {
                         const nw = startW - dx, nh = startH - dy;
@@ -143,12 +143,12 @@ class PixelFixer {
                     if (classes.contains('tr')) {
                         const nh = startH - dy;
                         if (nh > 100) { this.container.style.height = nh + 'px'; this.container.style.top = (startT + dy) + 'px'; }
-                        this.container.style.width = Math.max(100, startW + dx) + 'px';
+                        this.container.style.width = Math.max(50, startW + dx) + 'px';
                     }
                     if (classes.contains('bl')) {
                         const nw = startW - dx;
                         if (nw > 100) { this.container.style.width = nw + 'px'; this.container.style.left = (startL + dx) + 'px'; }
-                        this.container.style.height = Math.max(100, startH + dy) + 'px';
+                        this.container.style.height = Math.max(50, startH + dy) + 'px';
                     }
                     this.resizeCanvas();
                 }
