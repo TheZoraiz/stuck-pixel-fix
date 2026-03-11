@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stuck Pixel Fix</title>
+    <meta name="description" content="Repair stuck pixels on your screen with this high-performance, multi-box fixer tool. Simple, effective, and modern.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="instructions">
+        <strong>Info:</strong>
+        <ul>
+            <li>Drag fixer over stuck pixel</li>
+            <li>Resize by dragging edges/corners</li>
+            <li>Add multiple fixers as needed</li>
+            <li>Leave running for at least 10+ minutes</li>
+        </ul>
+    </div>
+
+    <div class="controls">
+        <div style="display: flex; gap: 12px; pointer-events: auto;">
+            <button id="add-btn">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg>
+                Add Fixer
+            </button>
+            <button id="info-btn" title="How to use">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg>
+            </button>
+        </div>
+        <button id="fullscreen-btn">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3H5a2 2 0 0 0-2 2v3m18 0V5a2 2 0 0 0-2-2h-3m0 18h3a2 2 0 0 0 2-2v-3M3 16v3a2 2 0 0 0 2 2h3"/></svg>
+            Fullscreen
+        </button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
